@@ -1,0 +1,50 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Barber Shop y Salón de Belleza · Demo de página web</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:#FFF9FA;--fg:#241420;--muted:#6B5A66;--line:#EBD9DF;--brand:#4A1D43;--on-brand:#FFFFFF;--accent:#F6B8C8;--on-accent:#241420;--d:'Syne',system-ui,sans-serif;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#150B13;--fg:#F7ECF0;--muted:#BBA6B2;--line:#35212F;--brand:#4A1D43;--on-brand:#FFFFFF;--accent:#F6B8C8;--on-accent:#241420}}
+:root[data-theme="dark"]{--bg:#150B13;--fg:#F7ECF0;--muted:#BBA6B2;--line:#35212F;--brand:#4A1D43;--on-brand:#FFFFFF;--accent:#F6B8C8;--on-accent:#241420}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*,*::before,*::after{box-sizing:inherit}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.wrap{max-width:62rem;margin:0 auto;padding:0 1.25rem}
+.hero{background:var(--brand);color:var(--on-brand);padding:clamp(2.5rem,9vw,5.5rem) 0 clamp(2rem,7vw,4rem)}
+h1{font-family:var(--d);font-weight:800;font-size:clamp(2.6rem,10vw,5.6rem);line-height:.98;letter-spacing:-.02em;margin:0 0 1rem;max-width:14ch;text-wrap:balance}
+.lede{font-size:clamp(1.05rem,2.6vw,1.35rem);max-width:34rem;margin:0 0 1.6rem}
+.btn{display:inline-block;background:var(--accent);color:var(--on-accent);font-weight:700;text-decoration:none;padding:.85rem 1.3rem;border-radius:.6rem;margin:0 .5rem .5rem 0}
+.btn.ghost{background:transparent;color:inherit;border:2px solid currentColor;padding:.75rem 1.2rem}
+.btn:focus-visible{outline:3px solid var(--fg);outline-offset:3px}
+.hero .btn:focus-visible{outline-color:var(--on-brand)}
+main{padding:clamp(1.5rem,5vw,3rem) 0}
+.split{display:grid;gap:1rem 3rem;padding:2rem 0;border-top:1px solid var(--line)}
+.split:first-child{border-top:0}
+@media(min-width:720px){.split{grid-template-columns:1fr 2fr}}
+h2{font-family:var(--d);font-size:clamp(1.7rem,4vw,2.3rem);line-height:1.1;margin:0}
+.rows{list-style:none;margin:0;padding:0}
+.rows li{display:grid;gap:.15rem;padding:1rem 0;border-bottom:1px solid var(--line)}
+.rows li:first-child{padding-top:0}
+.rows b{font-size:1.1rem}
+.rows span,.info p,.sub,.note{color:var(--muted)}
+.info p{margin:0 0 1rem}.info strong{color:var(--fg)}
+.sub{font-size:.9rem;margin:.9rem 0 0}
+.note{font-size:.85rem;padding-bottom:2rem}
+.bar{display:none;position:fixed;left:0;right:0;bottom:0;padding:.6rem 1.25rem calc(.6rem + env(safe-area-inset-bottom,0px));background:var(--bg);border-top:1px solid var(--line)}
+.bar .btn{display:block;text-align:center;margin:0}
+@media(max-width:719px){.bar{display:block}body{padding-bottom:5rem}}
+</style></head><body>
+<header class="hero"><div class="wrap">
+<h1>Barber Shop y Salón de Belleza</h1><p class="lede">Corte, barba y belleza en un solo lugar, todos los días hasta las 8 de la noche.</p>
+<p><a class="btn" href="https://wa.me/50231487415?text=Hola%2C%20quisiera%20agendar%20una%20cita.">Agendar por WhatsApp</a><a class="btn ghost" href="tel:+50231487415">Llamar</a></p>
+</div></header>
+<main class="wrap">
+<section class="split"><div><h2>Servicios</h2><p class="sub"></p></div><ul class="rows"><li><b>Corte de cabello</b><span>Clásico o moderno, para ellas y ellos.</span></li><li><b>Barba y perfilado</b><span>Arreglo y afeitado con navaja.</span></li><li><b>Peinados y color</b><span>Para el diario o para un evento.</span></li><li><b>Uñas y tratamientos</b><span>Manicure, pedicure y cuidado del cabello.</span></li></ul></section>
+<section class="split"><h2>Cuándo y dónde</h2><div class="info">
+<p><strong>Horario</strong><br>Todos los días, de 8:00 a 20:00.</p><p><strong>Dirección</strong><br>18 Calle 8-19, Ciudad de Guatemala</p>
+<p><a class="btn" href="https://www.google.com/maps/search/?api=1&query=14.6308003,-90.5129413">Cómo llegar</a></p></div></section>
+</main>
+<footer class="wrap note">Demo de ejemplo preparada para Barber Shop y Salón de Belleza. </footer>
+<div class="bar"><a class="btn" href="https://wa.me/50231487415?text=Hola%2C%20quisiera%20agendar%20una%20cita.">Agendar por WhatsApp</a></div>
+</body></html>
